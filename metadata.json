@@ -1,0 +1,7 @@
+{
+  "name": "AuraMind: Your Morning Sanctuary",
+  "description": "A mindful morning companion that provides personalized daily affirmations, AI-guided meditations, and a real-time voice coach to help you start your day with intention.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
